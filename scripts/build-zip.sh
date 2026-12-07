@@ -85,10 +85,13 @@ SKILL_ASSETS=(
   assets/agents/field-technician.png assets/agents/front-office.png
   assets/agents/review-analyser.png assets/agents/sales-coach.png
   assets/agents/weather.png
+  $(printf 'assets/agents/custom/agent-%02d.png ' $(seq 1 41))
   assets/backgrounds/zuper-glass-bg.jpg assets/backgrounds/zuper-sense-bg.jpg
   assets/backgrounds/zuper-breaker-bg.jpg
   assets/email/zuper-vertical-tight.png assets/email/zuper-emailer-sense.png
   assets/email/zuper-emailer-trades.png
+  assets/people/*.webp
+  assets/zuper-deck-master.pptx assets/zuper-document-template.docx
 )
 SKILL_OUT="$PWD/assets/zuper-brand-skill.zip"
 SKILL_STAGE="$(mktemp -d)"

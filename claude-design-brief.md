@@ -79,7 +79,8 @@ The styleguide ships ~190 named glyphs, including a core UI set (home, search, c
   - **Secondary — orange cover, white interiors.** Hero/title slide on the orange gradient (white title), with an orange title treatment; every other slide white. (Template: `pitch-deck/`.)
 - **Zuper Sense → black slides, always.** Any time the deck talks about **Zuper Sense**, those slides use the dark/black ground (`#09090B`, light‑bars background, `#FF8B5A` orange‑on‑dark) — regardless of which scheme the rest of the deck uses. Dark mode is reserved for Sense.
 - **Starting point: the master deck** — `assets/zuper-deck-master.pptx`. One file, both schemes: 36 slides, the 18 layouts in the primary scheme then the same 18 in the secondary. Every shape is editable, so delete the half and the layouts you don't need. `templates/deck-master/` is the primary scheme in HTML. All 18 layouts (title, agenda, section break, divider, content, split + product, stat, metrics grid, chart, comparison, timeline, two-column, quote, logo wall, team, Sense, Glass, closing) with placeholder copy. Duplicate it, delete the layouts you don't need, fill the rest.
-- Aptos Display / Aptos. Logo as a small bottom‑corner mark on every slide — **but on any content‑heavy slide where the mark would crowd the layout, omit the logo** rather than squeeze it in. (Applies to all slide types, not just one.)
+- **Nothing dark sits on the orange gradient.** On the gradient every mark is white, full or reduced opacity; ink is for white grounds only.
+- Aptos Display / Aptos. Logo as a small bottom‑right mark on every slide (nothing else in that corner), **but on any content‑heavy slide where the mark would crowd the layout, omit the logo** rather than squeeze it in. (Applies to all slide types, not just one.)
 - **Special full‑bleed slides** sit outside the white/orange contrast rule — use them as‑is in any deck, they don't count as "interiors": **Section break** (`slides/section-break.html`, full‑bleed orange "Outcome Era" houses illustration + white headline + `ZUPER CONFIDENTIAL` tag, between major sections), **Zuper Glass** (`slides/glass.html`, full‑bleed AR smart‑glasses photo with a dark scrim — reserved for Zuper Glass topics), and the black **Zuper Sense** slide above. Keep all copy in one corner/column over the scrim so it never overlaps the focal subject.
 
 ## 8. Case study (one‑pager)
@@ -87,6 +88,12 @@ Co‑branded customer story: orange‑gradient cover with **Zuper + client locku
 
 ## 8b. Imagery — mini humans (not stock photos)
 The **product is the hero** — lead with real Zuper screens, never generic stock photography. Add warmth with **mini humans**: small, animated pixel‑render workers (techs, crews, customers) that sit in a corner beside a headline or product screen. Keep them **small** (corner accent, thumb‑sized) and **sparing** (2–3 per deck or page, never repeated on one screen). If you notice the person before the message, scale it down — big reads as stock photography, small reads as Zuper.
+
+## 8b-2. Agents & people
+- **Ready-made agents** (`assets/agents/`), each with a persona name: Max (AR Agent), Mark (Business Analyst), Nova (CSR Agent), Bob (Field Agent), Ruby (Review Analyser), Ted (Sales Coach), Skye (Weather Forecast). Portrait tiles on peach card grounds; call each agent by its name.
+- **Custom-agent avatars** (`assets/agents/custom/agent-01.png` … `agent-41.png`): the 41 faces customers pick in Agent Studio. Custom agents only, never for a ready-made agent; one face per agent.
+- **Headshots** (`assets/people/<name>.webp`): customers and the Zuper team (Anand, Raghav, Seth, each also on the roof, and Ramya). Use a customer photo only with that person's own quote, name and title; never recolour or cut out.
+- **Zoom backgrounds** (`assets/zoom/`, 1920×1080: wordmark, logomark, roofing street) and **LinkedIn covers** (`assets/linkedin/`: trades, Sense).
 
 ## 8c. Social & display ads
 On‑brand banners across the standard IAB sizes — **leaderboard 728×90 · billboard 970×250 · medium rectangle 300×250 · large rectangle 336×280 · half page 300×600 · skyscraper 160×600 · mobile 320×100**.

@@ -5,7 +5,7 @@
 Non-negotiables:
 - One orange `#FD5000`, one primary action per screen. Status colours are semantic, never the brand orange.
 - Signature gradient: `linear-gradient(135deg,#1C0A06 0%,#7E1C0B 30%,#D43A14 64%,#F2864F 100%)`, dark top-left easing to light.
-- Decks follow one contrast rule: pick the cover colour, every interior slide takes the opposite. Primary scheme is a white cover with orange interiors. Dark slides are reserved for Zuper Sense only (`#09090B`, `#FF8B5A` orange-on-dark).
+- Decks follow one contrast rule: pick the cover colour, every interior slide takes the opposite. Nothing dark sits on the orange gradient; the logomark sits bottom-right on every slide. Primary scheme is a white cover with orange interiors. Dark slides are reserved for Zuper Sense only (`#09090B`, `#FF8B5A` orange-on-dark).
 - Product screens are always built as clean HTML mocks, never stock photos or screenshots of backgrounds.
 - No em dashes in copy. Banned vocab: seamless, leverage, unlock, empower, streamline, robust, elevate, holistic, synergy, ecosystem, revolutionary.
 - Charts are an emphasis ladder, never a rainbow: focus `#FD5000` (one series per chart) → comparison `#191919` → context `#7A7268` → field `#E7E0D6`; sequential = orange tints light→dark; polarity = status green/red, never brand orange; direct-label every series; never gradient fills, 3D or dual y-axes. Chart forms: https://datavizproject.com/
@@ -35,4 +35,6 @@ Non-negotiables:
 
 - [Design system bundle (zip)](https://zuper-dls.vercel.app/assets/zuper-design-system.zip): SKILL.md, tokens, components, UI kits, templates
 - [Logo, full colour SVG](https://zuper-dls.vercel.app/assets/logos/zuper-horizontal.svg): dark logo for light grounds; use the white variant on charcoal, dark UI or the orange gradient. Every lockup/variant is also hosted as .png and .eps (print) at the same path. Partner lockups: Zuper first, a hairline divider, clear space = the mark height either side, both marks at equal optical height, never merged or recoloured
+- [Agents](https://zuper-dls.vercel.app/#agents): 7 ready-made agents with persona names, Max (AR Agent), Mark (Business Analyst), Nova (CSR Agent), Bob (Field Agent), Ruby (Review Analyser), Ted (Sales Coach), Skye (Weather Forecast), at /assets/agents/<slug>.png; plus 41 custom-agent faces at /assets/agents/custom/agent-01.png … agent-41.png, for agents customers create (never for a ready-made agent)
+- [Zoom backgrounds and LinkedIn covers](https://zuper-dls.vercel.app/#assets): /assets/zoom/ (wordmark, logomark, roofing street, 1920×1080) and /assets/linkedin/ (trades, Sense)
 - [Headshots](https://zuper-dls.vercel.app/#assets): square .webp photos at /assets/people/: customers JT Ulyatt (Maven Roofing), David Keester (Oklahoma Generator), Rosalynn Verges (AI Roofing Revolution), Chris Little (Dickinson Roofing), Noe Madrigal (A&A Roofing), Lisa Crocker (Roof Doctors), Cooper Knutson (Russell's Quality Roofing), John Marrah (Marasun); Zuper team: Anand Subbaraj (CEO), Raghav G (CTO), Seth Nesbitt (CRO), each formal and on the roof, and Ramya Vijaya Ragavan (SVP, Customer Experience)

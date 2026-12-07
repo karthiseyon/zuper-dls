@@ -7,14 +7,14 @@
 </head>
 <body>
 <x-dc>
-<!-- @template name="Deck master (all layouts, empty)" description="16:9 Zuper master deck — every slide layout with placeholder copy only. Primary scheme: white cover, orange interiors, dark reserved for Sense, full-bleed break and Glass slides. Delete the layouts you don't need, fill the rest. Arrow keys to navigate, right-click a thumbnail to duplicate or delete." -->
+<!-- @template name="Deck master (all layouts, empty)" description="16:9 Zuper master deck, every slide layout with placeholder copy only. Primary scheme: white cover, orange interiors, dark reserved for Sense, full-bleed break and Glass slides. Delete the layouts you don't need, fill the rest. Arrow keys to navigate, right-click a thumbnail to duplicate or delete." -->
 <helmet>
 <script src="./ds-base.js"></script>
 </helmet>
 
 <x-import component-from-global-scope="deck-stage" from="./deck-stage.js" width="1920" height="1080" hint-size="100%,100%">
 
-  <!-- 01 · Title (WHITE cover — primary scheme) -->
+  <!-- 01 · Title (WHITE cover, primary scheme) -->
   <section data-label="01 Title" style="width:1920px;height:1080px;box-sizing:border-box;background:#fff;color:var(--text-primary);font-family:var(--font-deck);padding:150px;display:flex;flex-direction:column;justify-content:center;position:relative;">
     <div style="position:absolute;top:0;left:0;right:0;height:14px;background:linear-gradient(135deg,#1C0A06 0%,#7E1C0B 30%,#D43A14 64%,#F2864F 100%);"></div>
     <div style="font-family:var(--font-mono);font-size:26px;text-transform:uppercase;letter-spacing:.14em;color:var(--color-primary);margin-bottom:36px;">Eyebrow, audience or date</div>
@@ -117,7 +117,7 @@
       <img src="../../assets/logos/zuper-logomark-white.png" alt="Zuper" style="position:absolute;bottom:84px;right:96px;height:56px;width:auto;">
   </section>
 
-  <!-- 09 · Data, chart on a white card (ORANGE interior — marks never sit on the gradient) -->
+  <!-- 09 · Data, chart on a white card (ORANGE interior, marks never sit on the gradient) -->
   <section data-label="09 Chart" style="width:1920px;height:1080px;box-sizing:border-box;background:linear-gradient(135deg,#1C0A06 0%,#7E1C0B 30%,#D43A14 64%,#F2864F 100%);color:#fff;font-family:var(--font-deck);padding:120px 150px;position:relative;">
     <div style="font-family:var(--font-mono);font-size:24px;text-transform:uppercase;letter-spacing:.14em;color:rgba(255,255,255,.85);">Data, period</div>
     <h2 style="font-weight:800;font-size:68px;letter-spacing:-.03em;margin:20px 0 44px;max-width:1300px;text-wrap:balance;">The one takeaway from this chart</h2>
@@ -220,7 +220,7 @@
       <img src="../../assets/logos/zuper-logomark-white.png" alt="Zuper" style="position:absolute;bottom:84px;right:96px;height:56px;width:auto;">
   </section>
 
-  <!-- 16 · Zuper Sense (DARK — Sense content only) -->
+  <!-- 16 · Zuper Sense (DARK, Sense content only) -->
   <section data-label="16 Zuper Sense (dark)" style="width:1920px;height:1080px;box-sizing:border-box;background:#08080a url(../../assets/backgrounds/zuper-sense-bg.jpg) center/cover no-repeat;color:#FAFAFA;font-family:var(--font-deck);padding:150px;display:flex;flex-direction:column;justify-content:center;position:relative;">
     <div style="display:inline-flex;align-items:center;gap:12px;align-self:flex-start;background:rgba(255,139,90,.14);border:1px solid rgba(255,139,90,.3);color:#FF8B5A;font-family:var(--font-mono);font-size:22px;text-transform:uppercase;letter-spacing:.12em;padding:10px 20px;border-radius:999px;margin-bottom:30px;">Zuper Sense</div>
     <h2 style="font-weight:800;font-size:96px;letter-spacing:-.03em;margin:0;max-width:1440px;line-height:1.05;text-wrap:balance;">Headline for the Sense slide</h2>
@@ -249,7 +249,7 @@
       <img src="../../assets/logos/zuper-logomark-white.png" alt="Zuper" style="position:absolute;bottom:84px;right:96px;height:56px;width:auto;">
   </section>
 
-  <!-- 18 · Closing / next steps (WHITE — matches the cover) -->
+  <!-- 18 · Closing / next steps (WHITE, matches the cover) -->
   <section data-label="18 Closing" style="width:1920px;height:1080px;box-sizing:border-box;background:#fff;color:var(--text-primary);font-family:var(--font-deck);padding:150px;display:flex;flex-direction:column;justify-content:center;position:relative;">
     <div style="position:absolute;top:0;left:0;right:0;height:14px;background:linear-gradient(135deg,#1C0A06 0%,#7E1C0B 30%,#D43A14 64%,#F2864F 100%);"></div>
     <div style="font-family:var(--font-mono);font-size:26px;text-transform:uppercase;letter-spacing:.14em;color:var(--color-primary);margin-bottom:36px;">Next steps</div>

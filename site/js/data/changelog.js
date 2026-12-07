@@ -6,7 +6,8 @@ const VERSION="1.9";
 const CHANGELOG=[
   {v:"1.9",date:"12 Nov 2026",items:[
     "Zoom backgrounds: roofing street at sunset.",
-    "Brand assets: headshots for customers and the Zuper team, with rooftop shots of Anand, Raghav and Seth."
+    "Brand assets: headshots for customers and the Zuper team, with rooftop shots of Anand, Raghav and Seth.",
+    "Brand skill and design system zips: all 41 custom-agent faces, agent names, headshots and the deck and Word templates now ship inside."
   ]},
   {v:"1.8",date:"27 Oct 2026",items:[
     "Custom-agent avatars: the 33 faces customers pick in Agent Studio.",

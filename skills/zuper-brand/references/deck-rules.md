@@ -25,7 +25,9 @@ Use as-is in any deck; they don't count as interiors. Keep all copy in one corne
 
 ## Logo on slides
 
-Small Zuper logomark in a bottom corner of every slide, **but on any content-heavy slide where it would crowd the layout, drop the logo** rather than cram it in. White logo on orange/dark grounds, dark logo on white.
+Small Zuper logomark in the bottom-right corner of every slide, and nothing else in that corner, **but on any content-heavy slide where it would crowd the layout, drop the logo** rather than cram it in. White logo on orange/dark grounds, dark logo on white.
+
+**Nothing dark sits on the orange gradient.** On the gradient every mark (text, icons, logo, rules, chart marks) is white, at full or reduced opacity; ink `#191919` is for white grounds only.
 
 ## Layout reference
 

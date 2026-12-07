@@ -15,6 +15,8 @@ Never edit `assets/zuper-brand-skill.zip` or `llms-full.txt` by hand — they ar
 
 `assets/zuper-design-system.zip` is the opposite: it is **exported from Claude Design and committed as-is**, not built from this repo. Replace it by copying a fresh export over it (drop the `uploads/` folder first, it adds ~39 MB). `scripts/build-zip.sh` deliberately leaves it alone. Passing `--rebuild-ds-zip` regenerates it from `bundle/` + `slides/` + `templates/` and **discards the export**, so only do that if you mean to move the download back onto repo sources. Because of this, `bundle/` is a source mirror for reference and for Claude Design, and edits there no longer reach the shipped zip on their own.
 
+The live **Zuper Design System in Claude** is an org-shared artifact made from the Design System type (https://claude.ai/artifact/TYNPhn91t9i5tsMenwkUh1), its files under `project/` in the same layout as the zip. Update it in place, never as a new system: patch only the files that changed, 3-way merging text files against what is live (people edit it there), and point to .pptx/.docx by their DLS URL (the artifact can't store them). Refresh the zip the same way: the last zip as the base, newer repo files over it.
+
 ## Deck colour scheme (always apply)
 Every Zuper deck uses ONE of two contrast schemes — pick the cover colour, and every interior slide takes the opposite. Never mix interior colours.
 
